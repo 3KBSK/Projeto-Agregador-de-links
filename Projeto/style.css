@@ -1,0 +1,380 @@
+
+/* SELETOR UNIVERSAL (*)
+   Seleciona todos os elementos HTML da página. */
+*{
+    /* Remove as margens externas padrão. */
+    margin: 0;
+
+    /* Remove os espaçamentos internos padrão. */
+    padding: 0;
+
+    /* Inclui conteúdo, padding e borda no cálculo da largura e altura. */
+    box-sizing: border-box;
+}
+
+:root{
+
+   /* Define a cor padrão dos textos. */
+   --text-color: white;
+
+   /* Define a imagem de fundo do tema escuro. */
+   --bg-url: url(./assets/bg-mobile.jpg);
+
+   /* Define a cor e transparência das bordas. */
+   --stroke-color: rgba(255, 255, 255, 0.5);
+
+   /* Define a cor de fundo dos elementos com transparência. */
+   --surface-color: rgba(255, 255, 255, 0.1);
+
+   /* Define a cor de fundo dos elementos quando o mouse passa sobre eles. */
+   --surface-color-rover: rgba(0, 0, 0, 0.5);
+
+   /* Define a cor de destaque dos elementos interativos. */
+   --highlight-color: rgba(255, 255, 255, 0.1);
+
+   /* Define a imagem utilizada no botão do tema escuro. */
+   --switch-bg-url: url(./assets/moon-stars.svg);
+
+}
+
+/* TEMA CLARO
+   Altera os valores das variáveis quando a classe light está ativa. */
+.light{
+
+   /* Define a cor dos textos no tema claro. */
+   --text-color: black;
+
+   /* Define a imagem de fundo do tema claro. */
+   --bg-url: url(assets/bg-mobile-light.jpg);
+
+   /* Define a cor das bordas no tema claro. */
+   --stroke-color: rgba(0, 0, 0, 0.5);
+
+   /* Define a cor de fundo dos elementos no tema claro. */
+   --surface-color: rgba(0, 0, 0, 0.1);
+
+   /* Define a cor de fundo dos elementos durante a interação. */
+   --surface-color-rover: rgba(0, 0, 0, 0.5);
+
+   /* Define a cor de destaque no tema claro. */
+   --highlight-color: rgba(0, 0, 0, 0.1);
+
+   /* Define o ícone de sol utilizado no botão do tema claro. */
+   --switch-bg-url: url(./assets/Sun.svg);
+
+}
+
+/* BODY
+   Define a aparência geral do corpo da página. */
+body {
+
+    /* Aplica a imagem de fundo definida na variável, sem repetição, centralizada no topo e cobrindo a área disponível. */
+    background: var(--bg-url) no-repeat top center/cover;
+}
+
+/* SELETOR DE DESCENDENTES (body *)
+   Seleciona todos os elementos que estão dentro do body. */
+body * {
+
+    /* Define a fonte utilizada pelos elementos. */
+    font-family: 'Inter', sans-serif;
+
+    /* Aplica a cor de texto definida na variável. */
+    color: var(--text-color);
+}
+
+/* CONTAINER PRINCIPAL
+   Seleciona o elemento que possui o ID container. */
+#container {
+
+    /* Define a largura do container em 360 pixels. */
+    width: 360px;
+
+    /* Define as margens superior, laterais e inferior do container. */
+    margin: 56px auto 0px;
+}
+
+/* IMAGEM DO PERFIL
+   Seleciona a imagem que está dentro do elemento profile. */
+#profile img {
+
+    /* Faz a imagem se comportar como um elemento de bloco. */
+    display: block;
+
+    /* Define a largura da imagem em 112 pixels. */
+    width: 112px;
+
+    /* Centraliza a imagem horizontalmente. */
+    margin: auto;
+
+    /* Define o peso da fonte caso exista texto nesse elemento. */
+    font-weight: bold;
+}
+
+/* ÁREA DO PERFIL
+   Seleciona o elemento que possui o ID profile. */
+#profile {
+
+    /* Define o peso da fonte como negrito. */
+    font-weight: bold;
+
+    /* Define a altura das linhas do texto. */
+    line-height: px;
+
+    /* Centraliza o conteúdo textual horizontalmente. */
+    text-align: center;
+
+    /* Define o espaçamento externo superior do perfil. */
+    margin-top: au;
+}
+
+/* CONTROLE DO TEMA
+   Seleciona o elemento responsável por agrupar o botão de troca de tema. */
+/* CONTROLE DO TEMA
+   Seleciona o elemento responsável por agrupar o botão de troca de tema. */
+#switch {
+
+   /* Permite posicionar o botão em relação a este elemento. */
+   position: relative;
+
+   /* Define a largura do controle em 64 pixels. */
+   width: 64px;
+
+   /* Centraliza o controle horizontalmente e define margem vertical de 4 pixels. */
+   margin: 4px auto;
+}
+
+/* BOTÃO DO TEMA
+   Seleciona o botão que está dentro do controle switch. */
+#switch button {
+
+    /* Define a largura do botão em 32 pixels. */
+    width: 32px;
+
+    /* Define a altura do botão em 32 pixels. */
+    height: 32px;
+
+    /* Define o fundo branco e aplica o ícone definido na variável. */
+    background: white var(--switch-bg-url) no-repeat center;
+
+    /* Define uma borda preta de 1 pixel ao redor do botão. */
+    border: 1px solid black !important;
+
+    /* Remove a borda padrão do botão. */
+    border: 0;
+
+    /* Arredonda o botão até formar um círculo. */
+    border-radius: 50%;
+
+    /* Permite posicionar o botão livremente dentro do switch. */
+    position: absolute;
+
+    /* Posiciona o botão no centro vertical do controle. */
+    top: 50%;
+
+    /* Posiciona o botão no lado esquerdo do controle. */
+    left: 0;
+
+    /* Coloca o botão acima dos outros elementos sobrepostos. */
+    z-index: 1;
+
+    /* Define a posição inicial do botão, mantendo seu alinhamento vertical. */
+    transform: translate(0, -50%);
+
+    /* Anima suavemente a movimentação do botão durante 0,3 segundos. */
+    transition: transform 0.5s ease;
+}
+
+/* POSIÇÃO DO BOTÃO NO TEMA CLARO
+   Seleciona o botão quando o elemento raiz possui a classe light. */
+.light #switch button {
+
+    /* Move o botão 32 pixels para a direita, mantendo o alinhamento vertical. */
+    transform: translate(32px, -50%);
+}
+
+/* FUNDO DO CONTROLE
+   Seleciona a parte visual que representa a base do botão de tema. */
+#switch span {
+
+   /* Faz o elemento ocupar uma linha e aceitar dimensões. */
+   display: block;
+
+   /* Define a largura da base em 64 pixels. */
+   width: 64px;
+
+   /* Define a altura da base em 24 pixels. */
+   height: 24px;
+
+   /* Aplica a cor de fundo definida na variável. */
+   background: var(--surface-color);
+
+   /* Aplica a borda definida na variável. */
+   border: 1px solid var(--stroke-color);
+
+   /* Desfoca o conteúdo que aparece atrás do elemento. */
+   -webkit-backdrop-filter: blur(4px);
+
+   /* Arredonda completamente as extremidades da base. */
+   border-radius: 9999px;
+}
+
+/* LINKS
+   Seleciona todas as listas não ordenadas da página. */
+ul{
+
+    /* Remove os marcadores padrão da lista. */
+    list-style: none;
+
+    /* Define o espaçamento externo superior da lista. */
+    margin-top: 35px;
+
+    /* Ativa o modelo de layout Flexbox. */
+    display: flex;
+
+    /* Organiza os elementos filhos verticalmente. */
+    flex-direction: column;
+
+    /* Define um espaçamento de 32 pixels entre os elementos filhos. */
+    gap: 32px;
+}
+
+/* LINKS DENTRO DA LISTA
+   Seleciona os links que estão dentro dos itens de uma lista. */
+ul li a{
+
+    /* Transforma o link em um container Flexbox. */
+    display: flex;
+
+    /* Centraliza os elementos internos horizontalmente. */
+    justify-content: center;
+
+    /* Centraliza os elementos internos verticalmente. */
+    align-items: center;
+
+    /* Define o espaçamento interno vertical e horizontal do link. */
+    padding: 22px 24px;
+
+
+    /* BACKGROUND DA CAIXA DE TEXTO */
+
+    /* Aplica a cor de fundo definida na variável. */
+    background: var(--surface-color);
+
+    /* Define a espessura, o estilo e a cor da borda. */
+    border: 1px solid   var(--stroke-color);
+
+    /* Arredonda os cantos da caixa em 8 pixels. */
+    border-radius: 8px;
+
+    /* Desfoca o conteúdo que aparece atrás do link. */
+    backdrop-filter: blur(4px);
+
+    /* Aplica o mesmo efeito de desfoque em navegadores WebKit. */
+    -webkit-backdrop-filter: blur(4px);
+
+
+    /* DECORAÇÕES NO TEXTO */
+
+    /* Remove o sublinhado padrão dos links. */
+    text-decoration: none;
+
+    /* Define o peso da fonte como 500. */
+    font-weight: 500;
+
+
+    /* TRANSIÇÕES DA PÁGINA */
+
+    /* Anima gradualmente as alterações da propriedade background em 0,2 segundos. */
+    transition: background .2s;
+
+}
+
+/* PSEUDO-CLASSE :HOVER
+   Seleciona os links enquanto o mouse está posicionado sobre eles. */
+ul li a:hover{
+
+    /* Altera a cor de fundo do link durante a interação. */
+    background: var(--surface-color-rover);
+
+    /* Altera a cor da borda durante a interação. */
+    border: 1px solid var(--text-color);
+
+}
+
+
+/* REDES SOCIAIS
+   Seleciona o elemento responsável por organizar os links das redes sociais. */
+#social-links {
+    /* Organiza os links em um container Flexbox. */
+    display: flex;
+
+    /* Centraliza os links horizontalmente. */
+    justify-content: center;
+
+    /* Define um espaçamento de 16 pixels entre os links. */
+    gap: 16px;
+
+    /* Define um espaçamento externo superior de 50 pixels. */
+    margin-top: 50px;
+}
+
+/* LINKS DAS REDES SOCIAIS
+   Seleciona os links que estão dentro do elemento social-links. */
+#social-links a {
+    /* Define o tamanho da fonte e dos ícones em 50 pixels. */
+    font-size: 50px;
+
+    /* Remove a decoração padrão dos links. */
+    text-decoration: none;
+
+    /* Define o alinhamento dos elementos internos no eixo transversal. */
+    align-items: center;
+
+    /* Define o espaçamento interno dos links em 16 pixels. */
+    padding: 16px;
+
+    /* Anima gradualmente as alterações do fundo em 0,3 segundos. */
+    transition: background 0.3s;
+
+    /* Arredonda os cantos dos links em 8 pixels. */
+    border-radius: 8px;
+    
+}
+
+/* EFEITO HOVER DAS REDES SOCIAIS
+   Seleciona os links das redes sociais quando o mouse está sobre eles. */
+#social-links a:hover{
+    /* Aplica a cor de destaque definida na variável. */
+    background: var(--highlight-color);
+    
+    
+}
+
+/* PARÁGRAFOS
+   Seleciona todos os elementos de parágrafo da página. */
+p{
+   /* Define o espaçamento interno do parágrafo em 24 pixels. */
+   padding: 24px;
+
+   /* Centraliza o texto horizontalmente. */
+   text-align: center;
+
+   /* Define o tamanho da fonte em 24 pixels. */
+   font-size: 24px;
+
+   /* Define o peso da fonte como 350. */
+   font-weight: 350;
+}
+
+/* RODAPÉ
+   Seleciona o elemento footer, responsável pelo rodapé da página. */
+footer {
+
+   /* Centraliza o conteúdo do rodapé. */
+   text-align: center;
+
+   /* Define o tamanho da fonte em 35 pixels. */
+   font-size: 35px;
+
+}
