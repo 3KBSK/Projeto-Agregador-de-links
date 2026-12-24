@@ -15,7 +15,7 @@
 ## 📸 Preview
 
 <p align="center">
-  <img src="./assets/README-preview-composite.png" alt="Prévia do Agregador de Links" width="1000">
+  <img src="./Projeto/assets/README-preview-composite.png" alt="Preview do Agregador de Links" width="1000">
 </p>
 
 ## 💻 Sobre o projeto
