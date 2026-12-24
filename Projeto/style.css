@@ -70,6 +70,7 @@ body {
 
     /* Aplica a imagem de fundo definida na variável, sem repetição, centralizada no topo e cobrindo a área disponível. */
     background: var(--bg-url) no-repeat top center/cover;
+    height: 100vh;
 }
 
 /* SELETOR DE DESCENDENTES (body *)
