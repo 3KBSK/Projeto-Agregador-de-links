@@ -187,6 +187,12 @@ body * {
     transition: transform 0.5s ease;
 }
 
+#switch button:hover{
+   outline: 8px solid var(--highlight-color);
+}
+
+
+
 /* POSIÇÃO DO BOTÃO NO TEMA CLARO
    Seleciona o botão quando o elemento raiz possui a classe light. */
 .light #switch button {
