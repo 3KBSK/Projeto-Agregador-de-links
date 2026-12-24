@@ -88,10 +88,11 @@ body * {
 #container {
 
     /* Define a largura do container em 360 pixels. */
-    width: 360px;
-
+    width: 100%;
+    max-width: 588px;
     /* Define as margens superior, laterais e inferior do container. */
     margin: 56px auto 0px;
+    padding: 0 24px;
 }
 
 /* IMAGEM DO PERFIL
