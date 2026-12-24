@@ -1,92 +1,101 @@
-# 🔗 Projeto — Agregador de Links
 
-<p align="center">
-  Uma página personalizada para centralizar links e facilitar o acesso às redes sociais e plataformas digitais.
-</p>
+# Portfólio de Desenvolvedor · Developer Portfolio
 
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-</p>
+[Português](#português) | [English](#english)
 
----
+![Preview da página inicial / Home page preview](assets/preview.png)
 
-## 📸 Preview
+## Português
 
-<p align="center">
-  <img src="./Projeto/assets/README-preview-composite.png" alt="Preview do Agregador de Links" width="1000">
-</p>
+Portfólio responsivo para apresentar projetos, competências, experiência e contato, com um editor no próprio navegador. Feito sem frameworks e sem etapa de build.
 
-## 💻 Sobre o projeto
+### Funcionalidades
 
-O Agregador de Links é um projeto desenvolvido com o objetivo de reunir diferentes links em uma única página, oferecendo uma navegação simples, intuitiva e visualmente agradável.
+- Projetos com filtro por área, busca e janela de detalhes
+- Descrições resumidas nos cards, com o texto completo nos detalhes
+- Editor de perfil, projetos, competências e experiência
+- Exportação do conteúdo para `dados.js`
+- Tema claro e escuro, respeitando a preferência do sistema
+- Layout adaptado para celular e computador
 
-A aplicação permite centralizar redes sociais, portfólio e outros canais de contato em um só lugar.
+### Tecnologias
 
-## ✨ Funcionalidades
+- HTML5 semântico, incluindo o elemento `<dialog>`
+- CSS3 com variáveis, Grid e Flexbox
+- JavaScript puro (ES6+), `localStorage`, Canvas e Clipboard API
+- Google Fonts
 
-- 🌙 Alternância entre tema claro e escuro.
-- 🔗 Centralização de links personalizados.
-- 📱 Links diretos para redes sociais.
-- 💬 Integração com WhatsApp.
-- 🎨 Interface com efeitos visuais e transparência.
-- 🖥️ Layout adaptável a diferentes dispositivos.
-- ⚡ Ícones utilizando Ionicons.
+### Como executar
 
-## 🛠️ Tecnologias utilizadas
+1. Clone ou baixe este repositório.
+2. Abra `index.html` no navegador, ou use a extensão Live Server do VS Code.
 
-| Tecnologia | Aplicação |
-|---|---|
-| HTML5 | Estruturação da página |
-| CSS3 | Estilização e responsividade |
-| JavaScript | Interatividade e troca de temas |
-| Ionicons | Ícones das redes sociais |
-| Google Fonts | Tipografia Inter |
+### Como personalizar
 
-## 📂 Estrutura do projeto
+1. Clique em **Editar**, altere o conteúdo e salve. As mudanças ficam apenas no seu navegador.
+2. Para publicá-las, clique em **Baixar dados.js** e substitua `js/dados.js`.
+
+O botão Editar aparece localmente ou com `#editar` no fim do endereço. Ele não é protegido por senha, mas as alterações de um visitante não mudam o site publicado.
+
+### Como publicar no GitHub Pages
+
+Em **Settings > Pages**, escolha **Deploy from a branch**, selecione a branch `main`, a pasta `/(root)` e salve.
+
+## English
+
+A responsive portfolio to showcase projects, skills, experience and contact details, with a built-in browser editor. No frameworks and no build step. The interface text is in Portuguese.
+
+![Seção de projetos / Projects section](assets/projetos.png)
+
+### Features
+
+- Projects with category filters, search and a details window
+- Short descriptions on cards, full text in the details view
+- Editor for profile, projects, skills and experience
+- Content export to `dados.js`
+- Light and dark themes that follow the system preference
+- Layout for mobile and desktop
+
+### Built with
+
+- Semantic HTML5, including the `<dialog>` element
+- CSS3 with custom properties, Grid and Flexbox
+- Vanilla JavaScript (ES6+), `localStorage`, Canvas and Clipboard API
+- Google Fonts
+
+### Getting started
+
+1. Clone or download this repository.
+2. Open `index.html` in your browser, or use the VS Code Live Server extension.
+
+### Customizing
+
+1. Click **Editar** (Edit), change the content and save. Changes stay in your browser only.
+2. To publish them, click **Baixar dados.js** (Download) and replace `js/dados.js`.
+
+The edit button shows up locally or when `#editar` is added to the address. It is not password protected, but a visitor’s changes do not affect the published site.
+
+### Deploying to GitHub Pages
+
+Go to **Settings > Pages**, choose **Deploy from a branch**, select the `main` branch and the `/(root)` folder, then save.
+
+## Estrutura · Project structure
 
 ```text
-Projeto-Agregador-de-links/
-│
-├── Projeto/
-│   ├── assets/
-│   ├── .vscode/
-│   ├── index.html
-│   ├── style.css
+├── index.html
+├── README.md
+├── css/
+│   └── style.css
+├── js/
+│   ├── dados.js
 │   ├── script.js
-│   └── extension.json
-│
-└── README.md
+│   └── editor.js
+└── assets/
+    ├── img/
+    │   ├── api.jpg
+    │   ├── ecommerce.jpg
+    │   ├── mobile.jpg
+    │   └── saas.jpg
+    ├── preview.png
+    └── projetos.png
 ```
-
-## 🚀 Como executar
-
-1. Clone este repositório:
-
-```bash
-git clone https://github.com/3KBSK/Projeto-Agregador-de-links.git
-```
-
-2. Abra a pasta do projeto.
-3. Entre na pasta `Projeto`.
-4. Abra o arquivo `index.html` no navegador.
-
-Não é necessário instalar dependências ou configurar um servidor para executar a versão atual.
-
-## 📚 Objetivo de aprendizado
-
-Este projeto faz parte da minha jornada de desenvolvimento web, colocando em prática conceitos de estruturação HTML, estilização CSS e manipulação do DOM com JavaScript.
-
-## 👨‍💻 Autor
-
-**Erik Garcia**
-
-- [GitHub](https://github.com/3KBSK)
-- [LinkedIn](https://www.linkedin.com/in/erik-garcia-bb7962199/)
-
----
-
-<p align="center">
-  Desenvolvido por Erik Garcia.
-</p>
