@@ -1,122 +1,134 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <!-- Informa ao navegador que o documento utiliza HTML5. -->
 <html lang="pt-br" class="">
-<!-- Define o idioma da página como português brasileiro e inicia sem classes CSS. -->
+  <!-- Define o idioma da página como português brasileiro e inicia sem classes CSS. -->
 
-<head>
+  <head>
     <!-- Contém as configurações, os metadados e os recursos externos da página. -->
 
     <!-- Carrega antecipadamente os servidores do Google Fonts para agilizar o carregamento das fontes. -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
     <!-- Importa a fonte Inter com diferentes pesos e estilos para ser utilizada no CSS. -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
 
     <!-- Define a codificação de caracteres e configura a página para se adaptar à largura da tela. -->
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <!-- Define o título que aparece na aba do navegador. -->
     <title>Projeto</title>
 
     <!-- Conecta o arquivo CSS externo responsável pela aparência e organização dos elementos. -->
-    <link rel="stylesheet" href="./style.css">
-</head>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
 
-<body>
+  <body>
     <!-- Agrupa todo o conteúdo principal da página em um único elemento. -->
     <div id="container">
+      <!-- Agrupa a imagem e o nome de usuário na área de perfil. -->
+      <div id="profile">
+        <img
+          src="./assets/Avatar Circular com Gradiente Neon.png"
+          alt="Foto de erik garcia de perfil com camsa xadrez preta e branca "
+        />
+        <!-- Exibe uma imagem e fornece um texto alternativo para acessibilidade. -->
 
-        <!-- Agrupa a imagem e o nome de usuário na área de perfil. -->
-        <div id="profile">
-            <img
-                src="./assets/Avatar Circular com Gradiente Neon.png"
-                alt="Foto de Mayk Britto sorrindo usando oculos e camise prea, barba e fundo amarelo">
-            <!-- Exibe uma imagem e fornece um texto alternativo para acessibilidade. -->
+        <p>@erikgarcia.bsk</p>
+        <!-- Exibe o nome de usuário dentro de um parágrafo. -->
+      </div>
 
-            <p>@erikgarcia.bsk</p>
-            <!-- Exibe o nome de usuário dentro de um parágrafo. -->
-        </div>
+      <!-- Cria o controle de troca de tema e chama a função ToggleMode() quando clicado. -->
+      <div id="switch" onclick="ToggleMode()">
+        <!-- Representa o botão visual que muda de posição entre os temas. -->
+        <button></button>
+        <!-- Cria a base visual do controle de troca de tema. -->
+        <span></span>
+      </div>
 
-        <!-- Cria o controle de troca de tema e chama a função ToggleMode() quando clicado. -->
-        <div id="switch" onclick="ToggleMode()">
-            <!-- Representa o botão visual que muda de posição entre os temas. -->
-            <button></button>
-            <!-- Cria a base visual do controle de troca de tema. -->
-            <span></span>
-        </div>
+      <!-- Cria uma lista não ordenada para organizar os principais links da página. -->
+      <ul>
+        <li>
+          <!-- Cria um link para o Instagram e solicita que ele seja aberto em uma nova aba. -->
+          <a href="https://www.instagram.com/erikgarcia.bsk/" target="_blank"
+            >Seguir no instagram</a
+          >
+        </li>
 
-        <!-- Cria uma lista não ordenada para organizar os principais links da página. -->
-        <ul>
-            <li>
-                <!-- Cria um link para o Instagram e solicita que ele seja aberto em uma nova aba. -->
-                <a href="https://www.instagram.com/erikgarcia.bsk/" target="_blank">Seguir no instagram</a>
-            </li>
+        <li>
+          <!-- Cria um link provisório que ainda não direciona para uma página específica. -->
+          <a href="" target="_blank">Meu portifólio</a>
+        </li>
 
-            <li>
-                <!-- Cria um link provisório que ainda não direciona para uma página específica. -->
-                <a href="#" target="_blank">Meu portifólio</a>
-            </li>
+        <li>
+          <!-- Cria um link para o WhatsApp com uma mensagem preenchida automaticamente na conversa. -->
+          <a
+            href="https://wa.me/5511992724765?text=Olá!%20Tenho%20interesse%20em%20anunciar%20meu%20link%20no%20seu%20site!"
+            target="_blank"
+          >
+            Anuncie seu link aqui!
+          </a>
+        </li>
+      </ul>
 
-            <li>
-                <!-- Cria um link para o WhatsApp com uma mensagem preenchida automaticamente na conversa. -->
-                <a href="https://wa.me/5511992724765?text=Olá!%20Tenho%20interesse%20em%20anunciar%20meu%20link%20no%20seu%20site!" target="_blank">
-                    Anuncie seu link aqui!
-                </a>
-            </li>
-        </ul>
+      <!-- Agrupa os links das redes sociais e permite organizá-los visualmente pelo CSS. -->
+      <div id="social-links">
+        <!-- Cria um link para o perfil do LinkedIn com seu respectivo ícone. -->
+        <a
+          href="https://www.linkedin.com/in/erik-garcia-bb7962199/"
+          target="_blank"
+        >
+          <ion-icon name="logo-linkedin"></ion-icon>
+          <!-- Exibe o ícone do LinkedIn utilizando a biblioteca Ionicons. -->
+        </a>
 
-        <!-- Agrupa os links das redes sociais e permite organizá-los visualmente pelo CSS. -->
-        <div id="social-links">
-        
+        <!-- Cria um link direto para uma conversa no WhatsApp com seu respectivo ícone. -->
+        <a href="https://wa.me/5511992724765" target="_blank">
+          <ion-icon name="logo-whatsapp"></ion-icon>
+          <!-- Exibe o ícone do WhatsApp utilizando a biblioteca Ionicons. -->
+        </a>
 
-            <!-- Cria um link para o perfil do LinkedIn com seu respectivo ícone. -->
-            <a href="https://www.linkedin.com/in/erik-garcia-bb7962199/" target="_blank">
-                <ion-icon name="logo-linkedin"></ion-icon>
-                <!-- Exibe o ícone do LinkedIn utilizando a biblioteca Ionicons. -->
-            </a>
+        <!-- Cria um link para o perfil do GitHub com seu respectivo ícone. -->
+        <a href="https://github.com/3KBSK" target="_blank">
+          <ion-icon name="logo-github"></ion-icon>
+          <!-- Exibe o ícone do GitHub utilizando a biblioteca Ionicons. -->
+        </a>
 
-            <!-- Cria um link direto para uma conversa no WhatsApp com seu respectivo ícone. -->
-            <a href="https://wa.me/5511992724765" target="_blank">
-                <ion-icon name="logo-whatsapp"></ion-icon>
-                <!-- Exibe o ícone do WhatsApp utilizando a biblioteca Ionicons. -->
-            </a>
+        <!-- Cria um link para o Instagram e exibe seu respectivo ícone. -->
+        <a href="https://www.instagram.com/erikgarcia.bsk/"
+          ><ion-icon name="logo-instagram"></ion-icon
+        ></a>
+      </div>
 
-            <!-- Cria um link para o perfil do GitHub com seu respectivo ícone. -->
-            <a href="https://github.com/3KBSK" target="_blank">
-                <ion-icon name="logo-github"></ion-icon>
-                <!-- Exibe o ícone do GitHub utilizando a biblioteca Ionicons. -->
-            </a>
-            
-            <!-- Cria um link para o Instagram e exibe seu respectivo ícone. -->
-            <a href="https://www.instagram.com/erikgarcia.bsk/"><ion-icon name="logo-instagram"></ion-icon></a>
-        </div>
+      <!-- Exibe um texto de identificação do autor da página. -->
+      <p>Feito por Erik Garcia!</p>
 
-        <!-- Exibe um texto de identificação do autor da página. -->
-        <p>
-                Feito por Erik Garcia!
-        </p>
-
-        <!-- Agrupa os elementos que compõem o rodapé da página. -->
-        <footer>
-            <!-- Exibe o ícone da tecnologia HTML5. -->
-            <ion-icon name="logo-html5"></ion-icon> 
-            <!-- Exibe o ícone da tecnologia JavaScript. -->
-            <ion-icon name="logo-javascript"></ion-icon>
-            <!-- Exibe o ícone da tecnologia CSS3. -->
-            <ion-icon name="logo-css3"></ion-icon>
-            
-        </footer>
-
+      <!-- Agrupa os elementos que compõem o rodapé da página. -->
+      <footer>
+        <!-- Exibe o ícone da tecnologia HTML5. -->
+        <ion-icon name="logo-html5"></ion-icon>
+        <!-- Exibe o ícone da tecnologia JavaScript. -->
+        <ion-icon name="logo-javascript"></ion-icon>
+        <!-- Exibe o ícone da tecnologia CSS3. -->
+        <ion-icon name="logo-css3"></ion-icon>
+      </footer>
     </div>
 
     <!-- Importa a biblioteca Ionicons para disponibilizar os ícones utilizados no HTML. -->
-    <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"
+    ></script>
     <!-- Carrega uma versão alternativa da biblioteca para navegadores que não suportam módulos JavaScript. -->
-    <script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
-        <!-- Conecta o arquivo JavaScript externo responsável pelas funcionalidades da página. -->
-        <script src="./script.js"></script>
-    </body>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"
+    ></script>
+    <!-- Conecta o arquivo JavaScript externo responsável pelas funcionalidades da página. -->
+    <script src="./script.js"></script>
+  </body>
 </html>

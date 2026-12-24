@@ -15,7 +15,7 @@
 ## 📸 Preview
 
 <p align="center">
-  <img src="./Projeto/assets/README-preview-composite.png" alt="Preview do Agregador de Links" width="1000">
+  <img src="./assets/README-preview-composite.png" alt="Preview do Agregador de Links" width="1000">
 </p>
 
 ## 💻 Sobre o projeto
@@ -36,13 +36,13 @@ A aplicação permite centralizar redes sociais, portfólio e outros canais de c
 
 ## 🛠️ Tecnologias utilizadas
 
-| Tecnologia | Aplicação |
-|---|---|
-| HTML5 | Estruturação da página |
-| CSS3 | Estilização e responsividade |
-| JavaScript | Interatividade e troca de temas |
-| Ionicons | Ícones das redes sociais |
-| Google Fonts | Tipografia Inter |
+| Tecnologia   | Aplicação                       |
+| ------------ | ------------------------------- |
+| HTML5        | Estruturação da página          |
+| CSS3         | Estilização e responsividade    |
+| JavaScript   | Interatividade e troca de temas |
+| Ionicons     | Ícones das redes sociais        |
+| Google Fonts | Tipografia Inter                |
 
 ## 📂 Estrutura do projeto
 
