@@ -1,14 +1,22 @@
 # 🔗 Projeto — Agregador de Links
 
-\<p align="center">   Uma página personalizada para centralizar links e facilitar o acesso às redes sociais e plataformas digitais. \</p>
+<p align="center">
+  Uma página personalizada para centralizar links e facilitar o acesso às redes sociais e plataformas digitais.
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" alt="HTML5">   \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" alt="CSS3">   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript"> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+</p>
 
 ---
 
 ## 📸 Preview
 
-\<p align="center">   \<img src="./Projeto/assets/preview.png" alt="Prévia do Agregador de Links" width="350"> \</p>
+<p align="center">
+  <img src="./Projeto/assets/preview.png" alt="Prévia do Agregador de Links" width="350">
+</p>
 
 ## 💻 Sobre o projeto
 
@@ -28,13 +36,13 @@ A aplicação permite centralizar redes sociais, portfólio e outros canais de c
 
 ## 🛠️ Tecnologias utilizadas
 
-| Tecnologia   | Aplicação                       |
-| ------------ | ------------------------------- |
-| HTML5        | Estruturação da página          |
-| CSS3         | Estilização e responsividade    |
-| JavaScript   | Interatividade e troca de temas |
-| Ionicons     | Ícones das redes sociais        |
-| Google Fonts | Tipografia Inter                |
+| Tecnologia | Aplicação |
+|---|---|
+| HTML5 | Estruturação da página |
+| CSS3 | Estilização e responsividade |
+| JavaScript | Interatividade e troca de temas |
+| Ionicons | Ícones das redes sociais |
+| Google Fonts | Tipografia Inter |
 
 ## 📂 Estrutura do projeto
 
@@ -43,8 +51,6 @@ Projeto-Agregador-de-links/
 │
 ├── Projeto/
 │   ├── assets/
-│   │   ├── imagens e ícones
-│   │
 │   ├── .vscode/
 │   ├── index.html
 │   ├── style.css
@@ -56,7 +62,7 @@ Projeto-Agregador-de-links/
 
 ## 🚀 Como executar
 
-1. Faça o download ou clone este repositório:
+1. Clone este repositório:
 
 ```bash
 git clone https://github.com/3KBSK/Projeto-Agregador-de-links.git
@@ -81,6 +87,6 @@ Este projeto faz parte da minha jornada de desenvolvimento web, colocando em pr�
 
 ---
 
-\<p align="center">
-&#x20; Desenvolvido por Erik Garcia.
-\</p>
+<p align="center">
+  Desenvolvido por Erik Garcia.
+</p>
